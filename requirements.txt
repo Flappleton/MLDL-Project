@@ -1,0 +1,7 @@
+tensorflow>=2.15.0
+streamlit
+pillow
+numpy
+matplotlib
+seaborn
+scikit-learn
